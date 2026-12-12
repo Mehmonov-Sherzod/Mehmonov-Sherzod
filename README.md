@@ -1,45 +1,26 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=180&section=header&text=Mehmonov%20Sherzod&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+# Sherzod Mehmonov
 
+**.NET Backend Developer** · Tashkent, Uzbekistan
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/1sherzod_m) 
+I build backend systems with C# and ASP.NET Core and take them all the way to production: database design, APIs, authentication, deployment on Linux servers.
 
+## Tech stack
 
+**Backend:** C#, .NET 10, ASP.NET Core Web API, Entity Framework Core, LINQ, MediatR (CQRS), FluentValidation, Serilog  
+**Databases:** PostgreSQL, SQL Server, MySQL, SQLite  
+**Architecture:** Clean Architecture, N-Tier, Repository / Unit of Work, JWT auth with role- and permission-based access  
+**Infrastructure:** Linux (Debian), Nginx, Docker, systemd, Let's Encrypt, Cloudflare  
+**Also:** Node.js, JavaScript, React, Git
 
+## Projects
 
----
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **VaqtSync** — [vaqtsync.uz](https://vaqtsync.uz) | Multi-tenant attendance and HR platform (SaaS). 10+ organizations, 1,500+ employees, 20+ Hikvision turnstiles connected through a custom sync agent. *Commercial project, source is private.* | .NET 10, Clean Architecture, CQRS, EF Core, PostgreSQL, React |
+| **RashCenter** — [rashcenter.uz](https://rashcenter.uz) | Online educational book platform: REST API, JWT auth, book purchases with user balance. *Source is private.* | ASP.NET Core, EF Core, SQL Server |
+| **VetSafe** — [veterenarya.backend](https://github.com/Mehmonov-Sherzod/veterenarya.backend) | Multilingual (UZ/RU/EN) content backend for a veterinary and food-safety site, with an admin panel and media gallery. | ASP.NET Core Web API, N-Tier, EF Core, PostgreSQL |
+| **PDCA** — [pdca.uz](https://pdca.uz) | Infrastructure for the peer-reviewed journal *Plant Diversity of Central Asia*: deployment, SSL, mail server, backups, DOI integration. | Nginx, MySQL, Postfix, Linux |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+## Contact
 
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mehmonov-sherzod&show_icons=true&locale=en&layout=compact" alt="mehmonov-sherzod" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mehmonov-sherzod&show_icons=true&locale=en" alt="mehmonov-sherzod" /></p>
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-Generates a snake game from a github user contributions graph
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
-
-
-
-
+- LeetCode: [Sherzod-Mehmonov](https://leetcode.com/u/Sherzod-Mehmonov/)
