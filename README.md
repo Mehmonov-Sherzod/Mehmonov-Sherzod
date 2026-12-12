@@ -6,11 +6,10 @@ I build backend systems with C# and ASP.NET Core and take them all the way to pr
 
 ## Tech stack
 
-**Backend:** C#, .NET 10, ASP.NET Core Web API, Entity Framework Core, LINQ, MediatR (CQRS), FluentValidation, Serilog  
-**Databases:** PostgreSQL, SQL Server, MySQL, SQLite  
-**Architecture:** Clean Architecture, N-Tier, Repository / Unit of Work, JWT auth with role- and permission-based access  
-**Infrastructure:** Linux (Debian), Nginx, Docker, systemd, Let's Encrypt, Cloudflare  
-**Also:** Node.js, JavaScript, React, Git
+**Backend:** C#, .NET, ASP.NET Core Web API, Entity Framework Core  
+**Databases:** PostgreSQL, SQL Server  
+**Architecture:** Clean Architecture, CQRS, JWT authentication  
+**Infrastructure:** Linux, Nginx, Docker
 
 ## Projects
 
